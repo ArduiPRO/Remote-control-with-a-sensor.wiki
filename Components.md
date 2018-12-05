@@ -2,7 +2,7 @@
 
 [Jumper Wires](https://en.wikipedia.org/wiki/Jump_wire)
 
-[Resistors](https://en.wikipedia.org/wiki/Resistor)
+[ 4 10k Resistors](https://en.wikipedia.org/wiki/Resistor)
 
 [1 IR Receiver Module](http://wiki.sunfounder.cc/index.php?title=IR_Receiver_Module)
 
