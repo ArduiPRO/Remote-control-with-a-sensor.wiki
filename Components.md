@@ -1,6 +1,6 @@
 [ 1 Arduino UNO](https://en.wikipedia.org/wiki/Arduino)
 
-[Jumper Wires](https://en.wikipedia.org/wiki/Jump_wire)
+[9 Jumper Wires](https://en.wikipedia.org/wiki/Jump_wire)
 
 [ 4 1k Resistors](https://en.wikipedia.org/wiki/Resistor)
 
