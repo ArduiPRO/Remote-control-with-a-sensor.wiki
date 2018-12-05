@@ -1,0 +1,1 @@
+This project will consisit in using an IR transmitter to send HEX codes to a projector that will controlled by an apds 9960 sensor which will lead to you being able to control the projector with the movement of your hand. 
